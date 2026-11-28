@@ -1,1 +1,2 @@
 execute at @s run execute at @n[scores={descent_gravesaw_active=1..}] run damage @s 0.2 descent_items:saw by @n[scores={descent_gravesaw_active=1..}]
+execute at @s run particle block{block_state:"minecraft:redstone_block"} ~ ~1 ~ 0.3 0.3 0.3 0.3 1 normal
