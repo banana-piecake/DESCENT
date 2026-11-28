@@ -1,0 +1,134 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:using_item",
+    "on_true": {
+      "type": "minecraft:select",
+      "property": "minecraft:display_context",
+      "cases": [
+        {
+          "when": [
+            "firstperson_righthand"
+          ],
+          "model": {
+            "type": "minecraft:model",
+            "model": "scythe:item/bloodfell_longsword",
+            "transformation": {
+              "translation": [
+                1,
+                -0.4,
+                -0.25
+              ],
+              "left_rotation": [
+                0,
+                0,
+                0.9,
+                1
+              ],
+              "right_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                2,
+                2,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "when": [
+            "firstperson_lefthand"
+          ],
+          "model": {
+            "type": "minecraft:model",
+            "model": "scythe:item/bloodfell_longsword",
+            "transformation": {
+              "translation": [
+                1,
+                -0.4,
+                -0.75
+              ],
+              "left_rotation": [
+                0,
+                0,
+                0.9,
+                1
+              ],
+              "right_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                2,
+                2,
+                2
+              ]
+            }
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "scythe:item/bloodfell_longsword",
+        "transformation": {
+          "translation": [
+            -0.2,
+            -0.2,
+            -0.5
+          ],
+          "left_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "right_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            2,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "scythe:item/maw_of_the_void",
+      "transformation": {
+        "translation": [
+          -0.2,
+          -0.2,
+          -0.5
+        ],
+        "left_rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "right_rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          2,
+          2,
+          2
+        ]
+      }
+    }
+  }
+}
