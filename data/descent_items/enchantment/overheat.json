@@ -24,6 +24,23 @@
       {
         "requirements": {
           "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "descent_gravesaw_active": {
+              "min": 1
+            }
+          }
+        },
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "descent_items:weapons/gravesaw/sawing_hit"
+        },
+        "enchanted": "victim",
+        "affected": "victim"
+      },
+      {
+        "requirements": {
+          "type": "minecraft:entity_scores",
           "entity": "direct_attacker",
           "scores": {
             "descent_gravesaw_overheat_timer": {

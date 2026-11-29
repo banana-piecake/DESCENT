@@ -1,0 +1,57 @@
+{
+  "type": "minecraft:command",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_sword",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:enchantments": {
+                "descent_items:overheat": 1
+              },
+              "minecraft:custom_data": {
+                "descent": "gravesaw"
+              },
+              "minecraft:item_name": "Gravesaw",
+              "minecraft:item_model": "descent_items:gravesaw",
+              "minecraft:tooltip_style": "descent_tooltips:descent_tooltip_normal",
+              "minecraft:attribute_modifiers": [
+                {
+                  "type": "minecraft:attack_damage",
+                  "id": "minecraft:base_attack_damage",
+                  "amount": 6,
+                  "operation": "add_value",
+                  "slot": "mainhand"
+                },
+                {
+                  "type": "minecraft:attack_speed",
+                  "id": "minecraft:base_attack_speed",
+                  "amount": -2.4000000953674316,
+                  "operation": "add_value",
+                  "slot": "mainhand"
+                },
+                {
+                  "type": "minecraft:entity_interaction_range",
+                  "id": "descent:gravesaw_range",
+                  "amount": 0.1,
+                  "operation": "add_value",
+                  "slot": "mainhand"
+                }
+              ],
+              "minecraft:consumable": {
+                "consume_seconds": 1000,
+                "animation": "crossbow",
+                "sound": "minecraft:intentionally_empty",
+                "has_consume_particles": false
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
