@@ -7,12 +7,43 @@
       "property": "minecraft:display_context",
       "cases": [
         {
+          "when": "gui",
+          "model": {
+            "type": "minecraft:model",
+            "model": "descent_items:gravesaw_sawing",
+            "transformation": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "left_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "right_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                2,
+                2,
+                2
+              ]
+            }
+          }
+        },
+        {
           "when": [
             "firstperson_righthand"
           ],
           "model": {
             "type": "minecraft:model",
-            "model": "scythe:item/bloodfell_longsword",
+            "model": "descent_items:gravesaw_sawing",
             "transformation": {
               "translation": [
                 1,
@@ -45,7 +76,7 @@
           ],
           "model": {
             "type": "minecraft:model",
-            "model": "scythe:item/bloodfell_longsword",
+            "model": "descent_items:gravesaw_sawing",
             "transformation": {
               "translation": [
                 1,
@@ -75,11 +106,11 @@
       ],
       "fallback": {
         "type": "minecraft:model",
-        "model": "scythe:item/bloodfell_longsword",
+        "model": "descent_items:gravesaw_sawing",
         "transformation": {
           "translation": [
-            -0.2,
-            -0.2,
+            -0.1,
+            -0.1,
             -0.5
           ],
           "left_rotation": [
@@ -103,32 +134,70 @@
       }
     },
     "on_false": {
-      "type": "minecraft:model",
-      "model": "scythe:item/maw_of_the_void",
-      "transformation": {
-        "translation": [
-          -0.2,
-          -0.2,
-          -0.5
-        ],
-        "left_rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "right_rotation": [
-          0,
-          0,
-          0,
-          1
-        ],
-        "scale": [
-          2,
-          2,
-          2
-        ]
+      "type": "minecraft:select",
+      "property": "minecraft:display_context",
+      "cases": [
+        {
+          "when": "gui",
+          "model": {
+            "type": "minecraft:model",
+            "model": "descent_items:gravesaw",
+            "transformation": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "left_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "right_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                2,
+                2,
+                2
+              ]
+            }
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "descent_items:gravesaw",
+        "transformation": {
+          "translation": [
+            -0.1,
+            -0.1,
+            -0.5
+          ],
+          "left_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "right_rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            2,
+            2,
+            2
+          ]
+        }
       }
     }
-  }
+  },
+  "oversized_in_gui": true
 }
