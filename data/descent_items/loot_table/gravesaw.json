@@ -47,7 +47,14 @@
                 "animation": "crossbow",
                 "sound": "minecraft:intentionally_empty",
                 "has_consume_particles": false
-              }
+              },
+              "minecraft:lore": [
+                {
+                  "text": "< Crossover Item : Vaulted Echoes >",
+                  "color": "blue",
+                  "italic": false
+                }
+              ]
             }
           }
         }
