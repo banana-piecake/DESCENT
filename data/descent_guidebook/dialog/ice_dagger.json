@@ -4,7 +4,7 @@
   "body": [
     {
       "type": "minecraft:plain_message",
-      "contents": "The Ice Dagger is an early game shortsword that shoots out a beam of ice that explodes on hit, slowing down all entities nearby."
+      "contents": "The Ice Dagger is an early game dagger that shoots out a beam of ice that explodes on hit, slowing down all entities nearby."
     },
     {
       "type": "minecraft:item",
