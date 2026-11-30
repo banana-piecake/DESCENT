@@ -73,6 +73,32 @@
           "type": "minecraft:loot_table",
           "value": "descent_items:ice_dagger",
           "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:enchanted_book",
+          "weight": 3,
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:stored_enchantments": {
+                "descent_runes:frost_rune": 1
+              }
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:enchanted_book",
+          "weight": 1,
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:stored_enchantments": {
+                "descent_runes:slip_rune": 1
+              }
+            }
+          }
         }
       ],
       "rolls": {
