@@ -4,7 +4,7 @@
   "body": [
     {
       "type": "minecraft:plain_message",
-      "contents": "The Cursed Cleaver is a powerful sword that has the stats and abilities of a mace, landing a hit also slams victims to the ground, holding use allows you to charge up a powerful leap that launches all nearby entities into the air, holding for longer causes a bigger launch. Requires knowledge to perform ritual."
+      "contents": "The Cursed Cleaver is a powerful sword that has the stats and abilities of a mace, landing a hit applies weighted to victims, a new effect that pentuples your gravity and doubles your fall damage, but dissipates when you touch the ground, holding use allows you to charge up a powerful leap that launches all nearby entities into the air, holding for longer causes a bigger launch. Requires knowledge to perform ritual."
     },
     {
       "type": "minecraft:item",
