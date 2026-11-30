@@ -34,24 +34,6 @@
         },
         "enchanted": "attacker",
         "affected": "victim"
-      },
-      {
-        "effect": {
-          "type": "minecraft:apply_impulse",
-          "direction": [
-            0,
-            -1,
-            0
-          ],
-          "coordinate_scale": [
-            0,
-            1,
-            0
-          ],
-          "magnitude": 2
-        },
-        "enchanted": "attacker",
-        "affected": "victim"
       }
     ],
     "minecraft:attributes": [
