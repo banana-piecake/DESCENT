@@ -62,12 +62,10 @@ execute as @e[tag=descent_cave_angel_awake] run execute at @s run rotate @s faci
 execute as @e[tag=descent_cave_angel_awake] run execute at @s run execute if entity @p[distance=..16] run scoreboard players add @s descent_cave_angel_attack_timer 1
 execute at @e[scores={descent_cave_angel_attack_timer=50}] run playsound angelic_descent:teleport hostile @a ~ ~1 ~ 0.6 1.4
 execute as @e[scores={descent_cave_angel_attack_timer=60..}] run function descent_items:mobs/cave_angel/teleport/start
-execute as @e[tag=descent_angel_being_summon_marker] run execute at @s if score @s descent_cave_angel_marker_tick matches 20.. run function descent_items:mobs/cave_angel/cave_angel_marker_check
+execute as @e[tag=descent_cave_angel_summon_marker] run execute at @s if score @s descent_cave_angel_marker_tick matches 20.. run function descent_items:mobs/cave_angel/cave_angel_marker_check
 execute as @a run execute at @s if predicate descent_items:underground run function descent_items:mobs/cave_angel/tick_check
-scoreboard players add @e[tag=descent_angel_being_summon_marker] descent_cave_angel_marker_tick 1
-
-
-
+scoreboard players add @e[tag=descent_cave_angel_summon_marker] descent_cave_angel_marker_tick 1
+execute as @e[tag=descent_weighted] run execute at @s if predicate descent_items:on_floor run function angelic_descent:weapons/cursed_cleaver/weighted_remove
 
 #triggers
 execute as @a[scores={descent_parry_flash_trigger=..-1}] run function descent_items:parry/parry_flash_trigger
