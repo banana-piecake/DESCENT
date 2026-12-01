@@ -12,6 +12,7 @@
     "descent_guidebook:mechanics",
     "descent_guidebook:items",
     "descent_guidebook:minibosses",
-    "descent_guidebook:acts"
+    "descent_guidebook:acts",
+    "descent_guidebook:config"
   ]
 }

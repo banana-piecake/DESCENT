@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Configs",
+  "external_title": "Configs",
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": "Buttons to configure D E S C E N T, some may or may not require operator."
+  },
+  "inputs": [],
+  "can_close_with_escape": true,
+  "pause": false,
+  "exit_action": {
+    "label": "Back",
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "descent_guidebook:dialog_list"
+    }
+  },
+  "actions": [
+    {
+      "label": "Toggle Hipslot Keybind",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger descent_hipslot_trigger"
+      }
+    },
+    {
+      "label": "Toggle Parry Flash",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger descent_parry_flash_trigger"
+      }
+    },
+    {
+      "label": "Toggle Custom Better Combat Keybinds",
+      "width": 220,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function descent_items:better_combat_toggle"
+      }
+    }
+  ]
+}
