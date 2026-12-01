@@ -38,6 +38,13 @@
         "type": "minecraft:run_command",
         "command": "function descent_items:better_combat_toggle"
       }
+    },
+    {
+      "label": "Enable DPS Meter ",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function descent_items:dps_meter/tag_add"
+      }
     }
   ]
 }
