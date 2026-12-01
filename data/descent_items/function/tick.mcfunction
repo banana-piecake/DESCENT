@@ -79,9 +79,9 @@ execute as @a run execute if slots entity @s descent_items:diamond_rapier_item_m
 execute as @a run execute if slots entity @s descent_items:diamond_rapier_item_model_check run item modify entity @s descent_items:diamond_rapier_item_model_check descent_items:netherite_rapier_item_model
 
 #dps meter
-execute as @a run execute if score @s descent_dps_meter matches 0 run scoreboard players add @s descent_dps_reset_timer 1
-execute as @a run execute if score @s descent_dps_meter matches 1.. run function descent_items:dps_meter/damage_add
-execute as @a run execute if score @s descent_dps_total_damage matches 1.. run scoreboard players add @s descent_dps_timer 1
-execute as @a run execute if score @s descent_dps_reset_timer matches 100.. run function descent_items:dps_meter/reset
-title @a actionbar [{"text":"Dps : "},{"nbt":"dps","storage":"descent:dps"}]
+execute as @a[tag=descent_dps_meter] run execute if score @s descent_dps_meter matches 0 run scoreboard players add @s descent_dps_reset_timer 1
+execute as @a[tag=descent_dps_meter] run execute if score @s descent_dps_meter matches 1.. run function descent_items:dps_meter/damage_add
+execute as @a[tag=descent_dps_meter] run execute if score @s descent_dps_total_damage matches 1.. run scoreboard players add @s descent_dps_timer 1
+execute as @a[tag=descent_dps_meter] run execute if score @s descent_dps_reset_timer matches 100.. run function descent_items:dps_meter/reset
+title @a[tag=descent_dps_meter] actionbar [{"text":"Dps : "},{"nbt":"dps","storage":"descent:dps"}]
 
