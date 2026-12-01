@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:item_model": "descent_items:netherite_rapier",
+    "minecraft:item_name": "Netherite Rapier"
+  }
+}

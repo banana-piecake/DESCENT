@@ -70,3 +70,7 @@ execute as @e[tag=descent_weighted] run execute at @s if predicate descent_items
 #triggers
 execute as @a[scores={descent_parry_flash_trigger=..-1}] run function descent_items:parry/parry_flash_trigger
 execute as @a[scores={descent_parry_flash_trigger=1..}] run function descent_items:parry/parry_flash_trigger
+
+#netherite rapier thingamajig
+execute as @a run execute if slots entity @s descent_items:diamond_rapier_item_model_check_and_name run item modify entity @s descent_items:diamond_rapier_item_model_check_and_name descent_items:netherite_rapier_item_model_and_name
+execute as @a run execute if slots entity @s descent_items:diamond_rapier_item_model_check run item modify entity @s descent_items:diamond_rapier_item_model_check descent_items:netherite_rapier_item_model
