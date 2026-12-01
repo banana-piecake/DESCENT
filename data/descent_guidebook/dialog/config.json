@@ -40,7 +40,7 @@
       }
     },
     {
-      "label": "Toggle DPS Meter ",
+      "label": "Toggle DPS Meter",
       "action": {
         "type": "minecraft:run_command",
         "command": "function descent_items:dps_meter/tag_add"
