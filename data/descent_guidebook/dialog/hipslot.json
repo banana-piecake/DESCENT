@@ -18,7 +18,7 @@
   },
   "actions": [
     {
-      "label": "Toggle Hipslot",
+      "label": "Toggle Hipslot Keybind",
       "action": {
         "type": "minecraft:run_command",
         "command": "trigger descent_hipslot_trigger"
