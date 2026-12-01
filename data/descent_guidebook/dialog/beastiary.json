@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:dialog_list",
+  "title": "The Beastiary",
+  "external_title": "The Beastiary",
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": "D E S C E N T has several custom mobs you may encounter, you can find them here."
+  },
+  "inputs": [],
+  "can_close_with_escape": true,
+  "pause": false,
+  "exit_action": {
+    "label": "Back",
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "descent_guidebook:dialog_list"
+    }
+  },
+  "dialogs": [
+    "descent_guidebook:minibosses"
+  ]
+}
