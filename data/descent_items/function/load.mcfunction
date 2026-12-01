@@ -33,3 +33,10 @@ scoreboard objectives add descent_parry_flash_active dummy
 scoreboard objectives add descent_gravesaw_active dummy
 scoreboard objectives add descent_gravesaw_overheat dummy
 scoreboard objectives add descent_gravesaw_overheat_timer dummy
+
+
+scoreboard objectives add descent_dps_meter minecraft.custom:minecraft.damage_dealt
+scoreboard objectives add descent_dps_timer dummy
+scoreboard objectives add descent_dps_reset_timer dummy
+scoreboard objectives add descent_dps_total_damage dummy
+scoreboard objectives add descent_dps_temp dummy
