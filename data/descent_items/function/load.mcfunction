@@ -40,3 +40,4 @@ scoreboard objectives add descent_dps_timer dummy
 scoreboard objectives add descent_dps_reset_timer dummy
 scoreboard objectives add descent_dps_total_damage dummy
 scoreboard objectives add descent_dps_temp dummy
+scoreboard objectives add descent_numerical_constant dummy
