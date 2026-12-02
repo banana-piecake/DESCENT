@@ -79,6 +79,9 @@ execute as @a run execute if slots entity @s descent_items:diamond_rapier_item_m
 execute as @a run execute if slots entity @s descent_items:diamond_rapier_item_model_check run item modify entity @s descent_items:diamond_rapier_item_model_check descent_items:netherite_rapier_item_model
 
 #dps meter
+#execute as @e run execute if score @s descent_dps_damage_taken matches 1.. run execute at @s run execute on attacker run scoreboard players operation @s descent_dps_meter += @n descent_dps_damage_taken
+#execute as @e run execute if score @s descent_dps_damage_taken matches 1.. run execute at @s run execute on attacker run say hi
+#execute as @e run execute if score @s descent_dps_damage_taken matches 1.. run scoreboard players set @s descent_dps_total_damage 0
 execute as @a[tag=descent_dps_meter] run execute if score @s descent_dps_meter matches 0 run scoreboard players add @s descent_dps_reset_timer 1
 execute as @a[tag=descent_dps_meter] run execute if score @s descent_dps_meter matches 1.. run function descent_items:dps_meter/damage_add
 execute as @a[tag=descent_dps_meter] run execute if score @s descent_dps_total_damage matches 1.. run scoreboard players add @s descent_dps_timer 1
