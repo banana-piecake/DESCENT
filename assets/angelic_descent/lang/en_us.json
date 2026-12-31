@@ -16,5 +16,8 @@
   "enchantment.angelic_descent.warp_strike.desc": "Increases attack and move speed, but decreases damage.",
   "enchantment.angelic_descent.wing_ascent.desc": "Hold control to defy gravity.",
   "enchantment.angelic_descent.worm_hit_marker.desc": "Marker enchantment for void ripper.",
-  "enchantment.descent_items.bloom_weapons/void_powered.desc": "Decreases durability on use."
+  "enchantment.descent_items.bloom_weapons/void_powered.desc": "Decreases durability on use.",
+  "enchantment.descent_items.backfire.desc": "Parrying launches you backwards.",
+  "enchantment.descent_items.beserker.desc": "Hits harder but attacks slower, gain buffs on low health.",
+  "enchantment.descent_items.burn_marker.desc": "Marker enchantment for burn."
 }
