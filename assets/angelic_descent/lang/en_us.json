@@ -37,5 +37,13 @@
   "enchantment.descent_runes.extinguish_rune.desc": "Massively reduce burn duration.",
   "enchantment.descent_runes.flame_rune.desc": "Apply burn on hit at the cost of decreased damage.",
   "enchantment.descent_runes.force_rune.desc": "Deal increased damage and knockback.",
-  "enchantment.descent_runes.frost_rune.desc": "Apply slowness on hit at the cost of decreased damage."
+  "enchantment.descent_runes.frost_rune.desc": "Apply slowness on hit at the cost of decreased damage.",
+  "enchantment.descent_runes.giant_rune.desc": "Gain increased size, and many other changes that come along with it.",
+  "enchantment.descent_runes.gravity_rune.desc": "Gain decreased gravity.",
+  "enchantment.descent_runes.health_rune.desc": "Gain extra health points.",
+  "enchantment.descent_runes.improvised_defense_rune.desc": "Gain a chance to explode when taking damage.",
+  "enchantment.descent_runes.knockback_rune.desc": "Deal increased knockback.",
+  "enchantment.descent_runes.might_rune.desc": "Deal slightly extra damage.",
+  "enchantment.descent_runes.pluto_rune.desc": "Gain decreased size, and many other changes that come along with it.",
+  "enchantment.descent_runes.poison_rune.desc": "Apply poison on hit at the cost of decreased damage."
 }
