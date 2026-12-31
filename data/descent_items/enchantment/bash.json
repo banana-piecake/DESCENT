@@ -2,7 +2,57 @@
   "primary_items": "minecraft:shield",
   "anvil_cost": 8,
   "description": "Bash",
-  "effects": {},
+  "effects": {
+    "minecraft:tick": [
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "descent_items:shield_rework/bash/hold"
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:flags": {
+              "is_sneaking": true,
+              "is_swimming": false,
+              "is_on_ground": true,
+              "is_flying": false
+            }
+          }
+        },
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "descent_items:shield_rework/bash/sneak"
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "descent_bash_active_timer": 7
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "coordinate_scale": [
+            1,
+            0,
+            1
+          ],
+          "magnitude": 1.24
+        }
+      }
+    ]
+  },
   "max_cost": {
     "base": 50,
     "per_level_above_first": 0

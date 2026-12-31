@@ -96,3 +96,8 @@ execute as @a run execute if score #CONFIG descent_shield_rework_active matches 
 execute as @a run execute if score #CONFIG descent_shield_rework_active matches 1 if score @s descent_posture matches ..0 run function descent_items:shield_rework/force_disable
 execute as @a run execute if score @s descent_posture_using_shield matches 1.. run scoreboard players remove @s descent_posture_using_shield 1
 
+#bash ench
+execute as @e run execute if score @s descent_bash_active_timer matches 1.. run scoreboard players remove @s descent_bash_active_timer 1
+execute as @e run execute if score @s descent_bash_holding matches 1.. run scoreboard players remove @s descent_bash_holding 1
+execute as @a[scores={descent_bash_active_timer=1..}] run execute as @s at @s run execute as @e[distance=0.01..1.2] run damage @s 4 minecraft:player_attack by @n
+

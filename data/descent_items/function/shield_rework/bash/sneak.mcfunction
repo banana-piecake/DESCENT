@@ -1,0 +1,1 @@
+execute if score @s descent_bash_cooldown matches 120.. run scoreboard players set @s descent_bash_holding 2

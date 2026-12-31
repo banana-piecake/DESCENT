@@ -1,0 +1,1 @@
+scoreboard players add @s descent_bash_cooldown 1
