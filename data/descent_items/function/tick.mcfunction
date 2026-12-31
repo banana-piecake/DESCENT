@@ -93,4 +93,5 @@ title @a[tag=descent_dps_meter] actionbar [{"text":"Dps : "},{"nbt":"dps","stora
 #shield rework
 execute as @a[tag=descent_visible_posture] run title @s actionbar {"color":"#DBFFF8","score":{"name":"@s","objective":"descent_posture"}}
 execute as @a run execute unless score @s descent_posture matches 200.. run scoreboard players add @s descent_posture 1
+execute as @a run execute if score @s descent_posture matches ..0 run function descent_items:shield_rework/force_disable
 
