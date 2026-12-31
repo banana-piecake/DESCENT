@@ -28,5 +28,6 @@
   "enchantment.descent_items.riposte.desc": "Parrying grants a large damage increase on the next hit.",
   "enchantment.descent_items.sequencing.desc": "Chaining hits increases damage.",
   "enchantment.descent_items.soulburn.desc": "Chance to apply burn on hit, deal extra damage to burning targets.",
-  "enchantment.descent_items.steel_stance_marker.desc": "Marker enchantment for steel stance."
+  "enchantment.descent_items.steel_stance_marker.desc": "Marker enchantment for steel stance.",
+  "enchantment.descent_minibosses.echo_wisp_death_marker.desc": "Marker enchantment for echo wisp deaths."
 }
