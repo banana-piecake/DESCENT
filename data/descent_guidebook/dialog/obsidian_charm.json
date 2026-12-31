@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:notice",
+  "title": "Obsidian Charm",
+  "external_title": "Obsidian Charm",
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": "The Obsidian Charm is dropped by Lil Fiend when they are slain within the Nether, it is an accessory that grants fire resistance when worn."
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:diamond_sword",
+        "components": {
+          "minecraft:item_name": "Obsidian Charm",
+          "minecraft:item_model": "descent_items:obsidian_charm"
+        }
+      }
+    }
+  ],
+  "inputs": [],
+  "can_close_with_escape": true,
+  "pause": false,
+  "action": {
+    "label": "Back",
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "descent_guidebook:pact_from_below"
+    }
+  }
+}
