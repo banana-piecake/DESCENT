@@ -29,5 +29,13 @@
   "enchantment.descent_items.sequencing.desc": "Chaining hits increases damage.",
   "enchantment.descent_items.soulburn.desc": "Chance to apply burn on hit, deal extra damage to burning targets.",
   "enchantment.descent_items.steel_stance_marker.desc": "Marker enchantment for steel stance.",
-  "enchantment.descent_minibosses.echo_wisp_death_marker.desc": "Marker enchantment for echo wisp deaths."
+  "enchantment.descent_minibosses.echo_wisp_death_marker.desc": "Marker enchantment for echo wisp deaths.",
+  "enchantment.descent_runes.angelic_descent_rune.desc": "Gain infinite slow falling.",
+  "enchantment.descent_runes.blind_rage_rune.desc": "Gain a tremendous damage increase but gain infinite blindness.",
+  "enchantment.descent_runes.decay_rune.desc": "Apply wither on hit at the cost of decreased damage.",
+  "enchantment.descent_runes.defense_rune.desc": "Gain bonus armour points.",
+  "enchantment.descent_runes.extinguish_rune.desc": "Massively reduce burn duration.",
+  "enchantment.descent_runes.flame_rune.desc": "Apply burn on hit at the cost of decreased damage.",
+  "enchantment.descent_runes.force_rune.desc": "Deal increased damage and knockback.",
+  "enchantment.descent_runes.frost_rune.desc": "Apply slowness on hit at the cost of decreased damage."
 }
