@@ -126,6 +126,9 @@ scoreboard objectives add descent_mana_poison dummy
 
 scoreboard objectives add descent_random_knowledge dummy
 
+scoreboard objectives add descent_void_arena_lines_active dummy
+
 #config
 execute unless score #CONFIG descent_config_better_combat matches ..1 run function descent_items:better_combat_toggle
 execute unless score #CONFIG descent_shield_rework_active matches ..1 run function descent_items:shield_rework/shield_rework_toggle
+execute unless score #CONFIG descent_void_arena_lines_active matches ..1 run function angelic_descent:the_void/void_lines_toggle
