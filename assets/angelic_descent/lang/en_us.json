@@ -43,7 +43,20 @@
   "enchantment.descent_runes.health_rune.desc": "Gain extra health points.",
   "enchantment.descent_runes.improvised_defense_rune.desc": "Gain a chance to explode when taking damage.",
   "enchantment.descent_runes.knockback_rune.desc": "Deal increased knockback.",
-  "enchantment.descent_runes.might_rune.desc": "Deal slightly extra damage.",
+  "enchantment.descent_runes.might_rune.desc": "Deal a slight amount of extra damage.",
   "enchantment.descent_runes.pluto_rune.desc": "Gain decreased size, and many other changes that come along with it.",
-  "enchantment.descent_runes.poison_rune.desc": "Apply poison on hit at the cost of decreased damage."
+  "enchantment.descent_runes.poison_rune.desc": "Attackers have a small chance to get poisoned.",
+  "enchantment.descent_runes.power_rune.desc": "Deal a moderate amount of extra damage.",
+  "enchantment.descent_runes.quickness_rune.desc": "Attack faster at the cost of lower damage.",
+  "enchantment.descent_runes.rabbit_rune.desc": "Move faster and jump higher at the cost of decreased health.",
+  "enchantment.descent_runes.randomness_rune.desc": "Gain a low chance to deal massively increased damage.",
+  "enchantment.descent_runes.rapidity_rune.desc": "Attack much faster at the cost of much lower damage.",
+  "enchantment.descent_runes.shield_rune.desc": "Gain a small amount of bonus armour points.",
+  "enchantment.descent_runes.slime_rune.desc": "Gain a small amount of bounciness.",
+  "enchantment.descent_runes.slip_rune.desc": "Gain decreased air resistance and friction.",
+  "enchantment.descent_runes.softfall_rune.desc": "Take less fall damage.",
+  "enchantment.descent_runes.stillness_rune.desc": "Gain massively increased stats at the cost of not being able to move.",
+  "enchantment.descent_runes.strength_rune.desc": "Deal a large amount of extra damage.",
+  "enchantment.descent_runes.venom_rune.desc": "Apply poison on hit at the cost of decreased damage.",
+  "enchantment.descent_runes.vitality_rune.desc": "Gain a large amount of bonus health points."
 }
