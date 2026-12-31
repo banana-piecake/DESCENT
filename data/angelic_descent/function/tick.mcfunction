@@ -319,3 +319,19 @@ execute as @a run execute at @s if dimension angelic_descent:the_void run execut
 
 execute as @a run execute at @s if dimension angelic_descent:the_void run execute if block ~ ~-1 ~ minecraft:barrier run execute at @s run particle minecraft:end_rod ~ ~-0.5 ~ 1 0 1 0 20
 execute as @a run execute at @s if dimension angelic_descent:the_void run execute if block ~ ~-2 ~ minecraft:barrier run execute at @s run particle minecraft:end_rod ~ ~-0.5 ~ 1 0 1 0 20
+
+
+execute in angelic_descent:the_void run particle minecraft:end_rod 13 0 -13 0 4 0 0 15
+execute in angelic_descent:the_void run particle minecraft:end_rod -13 0 -13 0 4 0 0 15
+execute in angelic_descent:the_void run particle minecraft:end_rod 13 0 13 0 4 0 0 15
+execute in angelic_descent:the_void run particle minecraft:end_rod -13 0 13 0 4 0 0 15
+
+execute in angelic_descent:the_void run particle minecraft:end_rod -13 13 0 0 0 4 0 15
+execute in angelic_descent:the_void run particle minecraft:end_rod 13 13 0 0 0 4 0 15
+execute in angelic_descent:the_void run particle minecraft:end_rod 0 13 13 4 0 0 0 15
+execute in angelic_descent:the_void run particle minecraft:end_rod 0 13 -13 4 0 0 0 15
+
+execute in angelic_descent:the_void run particle minecraft:end_rod -13 -13 0 0 0 4 0 15
+execute in angelic_descent:the_void run particle minecraft:end_rod 13 -13 0 0 0 4 0 15
+execute in angelic_descent:the_void run particle minecraft:end_rod 0 -13 13 4 0 0 0 15
+execute in angelic_descent:the_void run particle minecraft:end_rod 0 -13 -13 4 0 0 0 15
