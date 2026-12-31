@@ -1,0 +1,44 @@
+{
+  "criteria": {
+    "block": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "player": {
+          "type": "minecraft:inverted",
+          "term": {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:equipment": {
+                "mainhand": {
+                  "components": {
+                    "minecraft:custom_data": {
+                      "descent": "basic_parry"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "damage": {
+          "dealt": {
+            "min": 3
+          },
+          "blocked": true,
+          "type": {
+            "tags": [
+              {
+                "id": "#descent_items:heavy_attack",
+                "expected": true
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "descent_items:shield_rework/block_heavy"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "values": [
+    "#minecraft:is_explosion",
+    "minecraft:sonic_boom",
+    "#minecraft:mace_smash",
+    "#minecraft:is_lightning",
+    "minecraft:dragon_breath",
+    "minecraft:spear",
+    "minecraft:trident",
+    "descent_items:obliteration"
+  ]
+}
