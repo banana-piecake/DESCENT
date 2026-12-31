@@ -149,6 +149,12 @@
         "id": "angelic_descent:air_drag",
         "amount": -0.2,
         "operation": "add_multiplied_base"
+      },
+      {
+        "attribute": "minecraft:fall_damage_multiplier",
+        "id": "angelic_descent:no_fall",
+        "amount": -1,
+        "operation": "add_multiplied_base"
       }
     ]
   }

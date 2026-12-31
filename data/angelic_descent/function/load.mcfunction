@@ -26,6 +26,7 @@ scoreboard objectives add p1.2 dummy
 scoreboard objectives add p2.2 dummy
 
 execute in angelic_descent:the_void run forceload add 0 0 0 0
+execute in angelic_descent:the_void positioned 0 0 0 run fill ~-14 ~14 ~-14 ~14 ~-14 ~14 minecraft:barrier hollow
 
 
 #worm
