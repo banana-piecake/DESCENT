@@ -1,0 +1,6 @@
+{
+  "description": "Curio",
+  "range": 256,
+  "sound_event": "minecraft:intentionally_empty",
+  "use_duration": 7
+}

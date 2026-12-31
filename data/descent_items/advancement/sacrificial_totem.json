@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "block": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "components": {
+            "minecraft:custom_data": {
+              "descent": "sacrificial_totem"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "descent_items:curios/sacrificial_totem"
+  }
+}

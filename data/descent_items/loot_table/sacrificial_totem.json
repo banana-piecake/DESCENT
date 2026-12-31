@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:command",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:goat_horn",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:custom_data": {
+                "descent": "sacrificial_totem"
+              },
+              "minecraft:item_name": "Sacrificial Totem",
+              "minecraft:item_model": "descent_items:sacrificial_totem",
+              "minecraft:tooltip_style": "descent_tooltips:descent_tooltip_normal",
+              "minecraft:instrument": {
+                "sound_event": "minecraft:intentionally_empty",
+                "range": 1,
+                "use_duration": 35,
+                "description": "Curio"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
