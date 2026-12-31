@@ -89,3 +89,8 @@ execute as @a[tag=descent_dps_meter] run execute if score @s descent_dps_total_d
 execute as @a[tag=descent_dps_meter] run execute if score @s descent_dps_reset_timer matches 100.. run function descent_items:dps_meter/reset
 title @a[tag=descent_dps_meter] actionbar [{"text":"Dps : "},{"nbt":"dps","storage":"descent:dps"}]
 
+
+#shield rework
+execute as @a[tag=descent_visible_posture] run title @s actionbar {"color":"#DBFFF8","score":{"name":"@s","objective":"descent_posture"}}
+execute as @a run execute unless score @s descent_posture matches 200.. run scoreboard players add @s descent_posture 1
+
