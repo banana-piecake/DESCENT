@@ -44,3 +44,4 @@ scoreboard objectives add descent_numerical_constant dummy
 #scoreboard objectives add descent_dps_damage_taken minecraft.custom:minecraft.damage_taken
 
 scoreboard objectives add descent_posture dummy
+scoreboard objectives add descent_posture_using_shield dummy
