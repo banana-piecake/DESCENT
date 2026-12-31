@@ -45,3 +45,4 @@ scoreboard objectives add descent_numerical_constant dummy
 
 scoreboard objectives add descent_posture dummy
 scoreboard objectives add descent_posture_using_shield dummy
+scoreboard objectives add descent_shield_rework_active dummy

@@ -52,6 +52,13 @@
         "type": "minecraft:run_command",
         "command": "function descent_items:shield_rework/tag_add"
       }
+    },
+    {
+      "label": "Toggle Shield Rework",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function descent_items:shield_rework/shield_rework_toggle"
+      }
     }
   ]
 }

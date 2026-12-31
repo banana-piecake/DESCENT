@@ -127,3 +127,4 @@ scoreboard objectives add descent_random_knowledge dummy
 
 #config
 execute unless score #CONFIG descent_config_better_combat matches ..1 run function descent_items:better_combat_toggle
+execute unless score #CONFIG descent_shield_rework_active matches ..1 run function descent_items:shield_rework/shield_rework_toggle

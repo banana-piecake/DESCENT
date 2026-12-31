@@ -1,2 +1,2 @@
-execute unless score @s descent_posture matches 180.. run scoreboard players add @s descent_posture 20
+execute if score #CONFIG descent_shield_rework_active matches 1 unless score @s descent_posture matches 180.. run scoreboard players add @s descent_posture 20
 advancement revoke @s only descent_items:attack
