@@ -45,6 +45,13 @@
         "type": "minecraft:run_command",
         "command": "function descent_items:dps_meter/tag_add"
       }
+    },
+    {
+      "label": "Toggle Visible Posture Meter",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function descent_items:shield_rework/tag_add"
+      }
     }
   ]
 }
