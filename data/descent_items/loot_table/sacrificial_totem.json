@@ -21,6 +21,10 @@
                 "range": 1,
                 "use_duration": 35,
                 "description": "Curio"
+              },
+              "minecraft:use_cooldown": {
+                "seconds": 35,
+                "cooldown_group": "descent:curio"
               }
             }
           }
