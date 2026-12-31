@@ -25,6 +25,21 @@
           }
         }
       ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "descent_items:obsidian_charm"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:location_check",
+        "predicate": {
+          "dimension": "minecraft:the_nether"
+        }
+      }
     }
   ]
 }
