@@ -19,5 +19,11 @@
   "enchantment.descent_items.bloom_weapons/void_powered.desc": "Decreases durability on use.",
   "enchantment.descent_items.backfire.desc": "Parrying launches you backwards.",
   "enchantment.descent_items.beserker.desc": "Hits harder but attacks slower, gain buffs on low health.",
-  "enchantment.descent_items.burn_marker.desc": "Marker enchantment for burn."
+  "enchantment.descent_items.burn_marker.desc": "Marker enchantment for burn.",
+  "enchantment.descent_items.dimensional_cut.desc": "Sneak to teleport forwards and slash.",
+  "enchantment.descent_items.leeching.desc": "Parrying heals you.",
+  "enchantment.descent_items.otherworldly_slash.desc": "Sneak to open a rift.",
+  "enchantment.descent_items.overheat.desc": "Overheating increases damage and applies burn on hit.",
+  "enchantment.descent_items.pandemonium.desc": "Getting low causes you to knockback nearby entities and apply daze.",
+  "enchantment.descent_items.riposte.desc": "Parrying grants a large damage increase on the next hit."
 }
