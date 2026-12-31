@@ -34,6 +34,8 @@ execute as @e[tag=aj.lil_fiend.root] run execute at @s run execute unless entity
 scoreboard players add @e[tag=!ritual,type=item,nbt={Item:{id:"minecraft:echo_shard",count:1,components:{"minecraft:custom_data":{descent:"pact_from_below"}}}}] descent_pact_from_below_timer 1
 execute as @e[scores={descent_pact_from_below_timer=60..},type=item,nbt={Item:{id:"minecraft:echo_shard",count:1,components:{"minecraft:custom_data":{descent:"pact_from_below"}}}}] run execute at @s run function descent_minibosses:lil_fiend/summon
 
+effect give @e[tag=descent_lil_fiend] minecraft:fire_resistance infinite 255 true
+
 #stargazer miniboss
 execute at @e[tag=aj.stargazer.root] run playsound minecraft:block.enchantment_table.use hostile @a ~ ~ ~ 0.7 0.6
 execute at @e[tag=aj.stargazer.root] run particle dust_color_transition{from_color:[0.149,0.086,0.302],to_color:[0.392,0.157,0.510],scale:2.4} ~ ~ ~ 0.3 1 0.3 0 5 normal
