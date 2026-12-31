@@ -35,6 +35,7 @@ scoreboard players add @e[tag=!ritual,type=item,nbt={Item:{id:"minecraft:echo_sh
 execute as @e[scores={descent_pact_from_below_timer=60..},type=item,nbt={Item:{id:"minecraft:echo_shard",count:1,components:{"minecraft:custom_data":{descent:"pact_from_below"}}}}] run execute at @s run function descent_minibosses:lil_fiend/summon
 
 effect give @e[tag=descent_lil_fiend] minecraft:fire_resistance infinite 255 true
+execute as @e[tag=descent_lil_fiend] run execute at @s if dimension minecraft:the_nether run effect give @s minecraft:resistance infinite 1 false
 
 #stargazer miniboss
 execute at @e[tag=aj.stargazer.root] run playsound minecraft:block.enchantment_table.use hostile @a ~ ~ ~ 0.7 0.6
