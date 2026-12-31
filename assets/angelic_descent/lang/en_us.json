@@ -82,5 +82,6 @@
   "enchantment.scythe.supernova.desc": "Pushes entities away from you.",
   "enchantment.scythe.true_fracture.desc": "Slash at a moderate range, dealing bonus area damage.",
   "enchantment.scythe.void_cull.desc": "Landing consecutive hits against low health entities obliterates them.",
-  "enchantment.scythe.withertouched.desc": "Bleed hits apply wither."
+  "enchantment.scythe.withertouched.desc": "Bleed hits apply wither.",
+  "enchantment.descent_items.bash.desc": "Sneak whilst blocking to charge forwards and bash enemies."
 }
