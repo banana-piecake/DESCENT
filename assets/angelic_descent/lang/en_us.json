@@ -2,5 +2,18 @@
   "biome.angelic_descent.the_void": "???",
   "death.attack.obliteration": "%1$s was obliterated",
   "death.attack.saw": "%1$s was sawed to death",
-  "enchantment.scythe.animosity.desc": "testing testing"
+  "enchantment.angelic_descent.card_marker.desc": "Marker enchantment for card entities.",
+  "enchantment.angelic_descent.crystal_marker.desc": "Marker enchantment for crystal entities.",
+  "enchantment.angelic_descent.cursed_cleaver_explosion.desc": "Marker enchantment for cursed cleaver explosions.",
+  "enchantment.angelic_descent.fiendtide.desc": "Sneak to summon magical spikes.",
+  "enchantment.angelic_descent.fracture.desc": "Victims take 3 extra magical blows per hit.",
+  "enchantment.angelic_descent.sculk_grenade_marker.desc": "Marker enchantment for sculk grenades.",
+  "enchantment.angelic_descent.fiendtide.desc": "Arrows have no gravity and summon a meteor on impact.",
+  "enchantment.angelic_descent.starlight_arrow_marker.desc": "Marker enchantment for starlight arrows.",
+  "enchantment.angelic_descent.subspace_dash.desc": "Removes gravity and decreases air resistance, sprint to either dash forwards or backwards based on direction.",
+  "enchantment.angelic_descent.void_dash.desc": "Whilst grounded, charge forwards, aerial usage is a dash. Hitting an entity creates an explosion.",
+  "enchantment.angelic_descent.void_explosion.desc": "Marker enchantment for maw of the void explosions.",
+  "enchantment.angelic_descent.warp_strike.desc": "Teleport forwards quickly, but not through walls or entities.",
+  "enchantment.angelic_descent.wing_ascent.desc": "Hold control to defy gravity.",
+  "enchantment.angelic_descent.worm_hit_marker.desc": "Marker enchantment for void ripper."
 }
