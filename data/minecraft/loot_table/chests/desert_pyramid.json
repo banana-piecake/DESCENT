@@ -159,7 +159,9 @@
             "components": {
               "minecraft:stored_enchantments": {
                 "descent_runes:force_rune": 1
-              }
+              },
+              "minecraft:item_model": "descent_items:rune_book",
+              "minecraft:item_name": "Rune Book"
             }
           }
         },
@@ -172,7 +174,9 @@
             "components": {
               "minecraft:stored_enchantments": {
                 "descent_runes:speed_rune": 1
-              }
+              },
+              "minecraft:item_model": "descent_items:rune_book",
+              "minecraft:item_name": "Rune Book"
             }
           }
         },
@@ -185,7 +189,9 @@
             "components": {
               "minecraft:stored_enchantments": {
                 "descent_runes:improvised_defense_rune": 1
-              }
+              },
+              "minecraft:item_model": "descent_items:rune_book",
+              "minecraft:item_name": "Rune Book"
             }
           }
         },

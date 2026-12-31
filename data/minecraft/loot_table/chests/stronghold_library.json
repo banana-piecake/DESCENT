@@ -56,7 +56,9 @@
             "components": {
               "minecraft:stored_enchantments": {
                 "descent_runes:decay_rune": 1
-              }
+              },
+              "minecraft:item_model": "descent_items:rune_book",
+              "minecraft:item_name": "Rune Book"
             }
           }
         }

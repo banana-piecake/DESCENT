@@ -83,7 +83,9 @@
             "components": {
               "minecraft:stored_enchantments": {
                 "descent_runes:frost_rune": 1
-              }
+              },
+              "minecraft:item_model": "descent_items:rune_book",
+              "minecraft:item_name": "Rune Book"
             }
           }
         },
@@ -96,7 +98,9 @@
             "components": {
               "minecraft:stored_enchantments": {
                 "descent_runes:slip_rune": 1
-              }
+              },
+              "minecraft:item_model": "descent_items:rune_book",
+              "minecraft:item_name": "Rune Book"
             }
           }
         }

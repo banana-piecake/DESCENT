@@ -318,7 +318,9 @@
             "components": {
               "minecraft:stored_enchantments": {
                 "descent_runes:pluto_rune": 1
-              }
+              },
+              "minecraft:item_model": "descent_items:rune_book",
+              "minecraft:item_name": "Rune Book"
             }
           }
         },
@@ -331,7 +333,9 @@
             "components": {
               "minecraft:stored_enchantments": {
                 "descent_runes:gravity_rune": 1
-              }
+              },
+              "minecraft:item_model": "descent_items:rune_book",
+              "minecraft:item_name": "Rune Book"
             }
           }
         },
@@ -344,7 +348,9 @@
             "components": {
               "minecraft:stored_enchantments": {
                 "descent_runes:angelic_descent_rune": 1
-              }
+              },
+              "minecraft:item_model": "descent_items:rune_book",
+              "minecraft:item_name": "Rune Book"
             }
           }
         },
@@ -357,7 +363,9 @@
             "components": {
               "minecraft:stored_enchantments": {
                 "descent_runes:strength_rune": 1
-              }
+              },
+              "minecraft:item_model": "descent_items:rune_book",
+              "minecraft:item_name": "Rune Book"
             }
           }
         }

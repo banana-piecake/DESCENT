@@ -141,7 +141,9 @@
             "components": {
               "minecraft:stored_enchantments": {
                 "descent_runes:slime_rune": 1
-              }
+              },
+              "minecraft:item_model": "descent_items:rune_book",
+              "minecraft:item_name": "Rune Book"
             }
           }
         },
@@ -154,7 +156,9 @@
             "components": {
               "minecraft:stored_enchantments": {
                 "descent_runes:venom_rune": 1
-              }
+              },
+              "minecraft:item_model": "descent_items:rune_book",
+              "minecraft:item_name": "Rune Book"
             }
           }
         }
