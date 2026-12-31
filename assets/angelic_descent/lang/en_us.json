@@ -25,5 +25,8 @@
   "enchantment.descent_items.otherworldly_slash.desc": "Sneak to open a rift.",
   "enchantment.descent_items.overheat.desc": "Overheating increases damage and applies burn on hit.",
   "enchantment.descent_items.pandemonium.desc": "Getting low causes you to knockback nearby entities and apply daze.",
-  "enchantment.descent_items.riposte.desc": "Parrying grants a large damage increase on the next hit."
+  "enchantment.descent_items.riposte.desc": "Parrying grants a large damage increase on the next hit.",
+  "enchantment.descent_items.sequencing.desc": "Chaining hits increases damage.",
+  "enchantment.descent_items.soulburn.desc": "Chance to apply burn on hit, deal extra damage to burning targets.",
+  "enchantment.descent_items.steel_stance_marker.desc": "Marker enchantment for steel stance."
 }
