@@ -288,3 +288,34 @@ scoreboard players add @e[limit=1,tag=descent_void_guardians_marker] descent_voi
 execute if entity @e[limit=1,tag=descent_void_guardians_marker] as @e[limit=1,tag=descent_void_guardians_marker] at @s if score @s descent_void_guardians_dialogue_timer matches 1..135 run function angelic_descent:void_guardians_dialogue_tick
 execute as @e if score @s descent_void_guardians_dialogue_timer matches 96..125 run execute at @s run playsound minecraft:block.ancient_debris.place hostile @a[distance=..64] ~ ~ ~ 2 2
 execute as @e if score @s descent_void_guardians_dialogue_timer matches 135 run title @a[nbt={Dimension:"angelic_descent:the_void"}] actionbar [{"color":"#FF9317","text":"♫ "},{"color":"#FFA11C","text":"N"},{"color":"#FFAE22","text":"o"},{"color":"#FFBC27","text":"w "},{"color":"#FFC92D","text":"p"},{"color":"#FFD732","text":"l"},{"color":"#FFE538","text":"a"},{"color":"#FFF23D","text":"y"},{"color":"#FFF847","text":"i"},{"color":"#FFF755","text":"n"},{"color":"#FFF563","text":"g "},{"color":"#FFF471","text":": "},{"color":"#FFF27E","text":"E"},{"color":"#FFF18C","text":"m"},{"color":"#FFEF9A","text":"p"},{"color":"#FFEEA8","text":"i"},{"color":"#FFEF9A","text":"r"},{"color":"#FFF18C","text":"i"},{"color":"#FFF27E","text":"c"},{"color":"#FFF471","text":"a"},{"color":"#FFF563","text":"l "},{"color":"#FFF755","text":"E"},{"color":"#FFF847","text":"g"},{"color":"#FFF23D","text":"o "},{"color":"#FFE538","text":"-  "},{"color":"#FFD732","text":"R"},{"color":"#FFC92D","text":"i"},{"color":"#FFBC27","text":"e"},{"color":"#FFAE22","text":"n "},{"color":"#FF9317","text":"♫"}]
+
+
+
+
+#border stuff
+
+execute as @a run execute at @s if dimension angelic_descent:the_void run execute if block ~-1 ~ ~ minecraft:light_blue_wool run execute at @s run particle minecraft:end_rod ~-0.5 ~ ~ 0 1 1 0 20
+execute as @a run execute at @s if dimension angelic_descent:the_void run execute if block ~-2 ~ ~ minecraft:light_blue_wool run execute at @s run particle minecraft:end_rod ~-0.5 ~ ~ 0 1 1 0 20
+execute as @a run execute at @s if dimension angelic_descent:the_void run execute if block ~-1 ~1 ~ minecraft:light_blue_wool run execute at @s run particle minecraft:end_rod ~-0.5 ~1 ~ 0 1 1 0 20
+execute as @a run execute at @s if dimension angelic_descent:the_void run execute if block ~-2 ~1 ~ minecraft:light_blue_wool run execute at @s run particle minecraft:end_rod ~-0.5 ~1 ~ 0 1 1 0 20
+
+execute as @a run execute at @s if dimension angelic_descent:the_void run execute if block ~1 ~ ~ minecraft:light_blue_wool run execute at @s run particle minecraft:end_rod ~0.5 ~ ~ 0 1 1 0 20
+execute as @a run execute at @s if dimension angelic_descent:the_void run execute if block ~2 ~ ~ minecraft:light_blue_wool run execute at @s run particle minecraft:end_rod ~0.5 ~ ~ 0 1 1 0 20
+execute as @a run execute at @s if dimension angelic_descent:the_void run execute if block ~1 ~1 ~ minecraft:light_blue_wool run execute at @s run particle minecraft:end_rod ~0.5 ~1 ~ 0 1 1 0 20
+execute as @a run execute at @s if dimension angelic_descent:the_void run execute if block ~2 ~1 ~ minecraft:light_blue_wool run execute at @s run particle minecraft:end_rod ~0.5 ~1 ~ 0 1 1 0 20
+
+execute as @a run execute at @s if dimension angelic_descent:the_void run execute if block ~ ~ ~-1 minecraft:light_blue_wool run execute at @s run particle minecraft:end_rod ~ ~ ~-0.5 1 1 0 0 20
+execute as @a run execute at @s if dimension angelic_descent:the_void run execute if block ~ ~ ~-2 minecraft:light_blue_wool run execute at @s run particle minecraft:end_rod ~ ~ ~-0.5 1 1 0 0 20
+execute as @a run execute at @s if dimension angelic_descent:the_void run execute if block ~ ~1 ~-1 minecraft:light_blue_wool run execute at @s run particle minecraft:end_rod ~ ~1 ~-0.5 1 1 0 0 20
+execute as @a run execute at @s if dimension angelic_descent:the_void run execute if block ~ ~1 ~-2 minecraft:light_blue_wool run execute at @s run particle minecraft:end_rod ~ ~1 ~-0.5 1 1 0 0 20
+
+execute as @a run execute at @s if dimension angelic_descent:the_void run execute if block ~ ~ ~1 minecraft:light_blue_wool run execute at @s run particle minecraft:end_rod ~ ~ ~0.5 1 1 0 0 20
+execute as @a run execute at @s if dimension angelic_descent:the_void run execute if block ~ ~ ~2 minecraft:light_blue_wool run execute at @s run particle minecraft:end_rod ~ ~ ~0.5 1 1 0 0 20
+execute as @a run execute at @s if dimension angelic_descent:the_void run execute if block ~ ~1 ~1 minecraft:light_blue_wool run execute at @s run particle minecraft:end_rod ~ ~1 ~0.5 1 1 0 0 20
+execute as @a run execute at @s if dimension angelic_descent:the_void run execute if block ~ ~1 ~2 minecraft:light_blue_wool run execute at @s run particle minecraft:end_rod ~ ~1 ~0.5 1 1 0 0 20
+
+execute as @a run execute at @s if dimension angelic_descent:the_void run execute if block ~ ~3 ~ minecraft:light_blue_wool run execute at @s run particle minecraft:end_rod ~ ~2.5 ~ 1 0 1 0 20
+execute as @a run execute at @s if dimension angelic_descent:the_void run execute if block ~ ~4 ~ minecraft:light_blue_wool run execute at @s run particle minecraft:end_rod ~ ~2.5 ~ 1 0 1 0 20
+
+execute as @a run execute at @s if dimension angelic_descent:the_void run execute if block ~ ~-1 ~ minecraft:light_blue_wool run execute at @s run particle minecraft:end_rod ~ ~-0.5 ~ 1 0 1 0 20
+execute as @a run execute at @s if dimension angelic_descent:the_void run execute if block ~ ~-2 ~ minecraft:light_blue_wool run execute at @s run particle minecraft:end_rod ~ ~-0.5 ~ 1 0 1 0 20
