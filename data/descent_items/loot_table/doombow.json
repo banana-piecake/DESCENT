@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:crossbowa",
+          "name": "minecraft:crossbow",
           "modifier": {
             "type": "minecraft:set_components",
             "components": {
