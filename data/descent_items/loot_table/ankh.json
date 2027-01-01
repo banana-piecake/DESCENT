@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:command",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:goat_horn",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:custom_data": {
+                "descent": "ankh"
+              },
+              "minecraft:item_name": "Ankh",
+              "minecraft:item_model": "descent_items:ankh",
+              "minecraft:tooltip_style": "descent_tooltips:descent_tooltip_normal",
+              "minecraft:instrument": "descent_items:curio",
+              "minecraft:use_cooldown": {
+                "seconds": 27,
+                "cooldown_group": "descent:curio"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
