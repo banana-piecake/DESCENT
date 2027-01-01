@@ -2,6 +2,7 @@
   "replace": false,
   "values": [
     "descent_items:bash",
-    "descent_items:retribution"
+    "descent_items:retribution",
+    "descent_items:divide"
   ]
 }
