@@ -4,7 +4,7 @@
     "color": "#a9bafe"
   },
   "exclusive_set": "#scythe:inherent",
-  "supported_items": "#minecraft:swords",
+  "supported_items": "#minecraft:pickaxes",
   "weight": 1,
   "max_level": 1,
   "min_cost": {
@@ -24,7 +24,7 @@
       {
         "requirements": {
           "type": "minecraft:random_chance",
-          "chance": 0.3
+          "chance": 0.2
         },
         "effect": {
           "type": "minecraft:run_function",

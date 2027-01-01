@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:command",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_pickaxe",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:item_name": "Bloodfell Pickaxe",
+              "minecraft:item_model": "descent_items:bloodfell_pickaxe",
+              "minecraft:tooltip_style": "descent_tooltips:descent_tooltip_normal",
+              "minecraft:enchantments": {
+                "scythe:haemokinesis": 1,
+                "scythe:animosity": 1
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
