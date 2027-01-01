@@ -1,0 +1,1 @@
+execute on origin run execute at @s run summon minecraft:tnt_minecart ^ ^1 ^12

@@ -89,5 +89,6 @@
   "enchantment.descent_items.commencement.desc": "Increases damage to end mobs.",
   "enchantment.descent_items.banishment.desc": "Increases damage to nether mobs.",
   "enchantment.descent_items.ankh_marker.desc": "Marker enchantment for ankh.",
-  "enchantment.scythe.haemokinesis.desc": "Grants a random chance to gain mining buffs when taking damage to aid with escape."
+  "enchantment.scythe.haemokinesis.desc": "Grants a random chance to gain mining buffs when taking damage to aid with escape.",
+  "enchantment.descent_items.stupid_cart_enchant.desc": "Stupid crossbow enchant (explosive)."
 }

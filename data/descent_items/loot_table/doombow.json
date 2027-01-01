@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:command",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:crossbowa",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:item_name": "Stupid Crossbow of Doom",
+              "minecraft:tooltip_style": "descent_tooltips:descent_tooltip_normal",
+              "minecraft:lore": [
+                "NO NO NO NO NO NO NO NO"
+              ],
+              "minecraft:enchantments": {
+                "descent_items:stupid_cart_enchant": 1
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
