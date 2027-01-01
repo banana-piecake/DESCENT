@@ -87,5 +87,6 @@
   "enchantment.descent_items.retribution.desc": "Increases damage to illagers.",
   "enchantment.descent_items.divide.desc": "Increases damage to mobs that can split and stops them from dividing.",
   "enchantment.descent_items.commencement.desc": "Increases damage to end mobs.",
-  "enchantment.descent_items.banishment.desc": "Increases damage to nether mobs."
+  "enchantment.descent_items.banishment.desc": "Increases damage to nether mobs.",
+  "enchantment.descent_items.ankh_marker.desc": "Marker enchantment for ankh."
 }

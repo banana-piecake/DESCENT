@@ -1,0 +1,50 @@
+{
+  "description": "Ankh Marker",
+  "supported_items": "minecraft:echo_shard",
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "slots": [
+    "any"
+  ],
+  "effects": {
+    "minecraft:tick": [
+      {
+        "effect": {
+          "type": "minecraft:explode",
+          "attribute_to_user": true,
+          "knockback_multiplier": 3,
+          "offset": [
+            0,
+            1,
+            0
+          ],
+          "radius": 8,
+          "create_fire": false,
+          "block_interaction": "none",
+          "sound": "minecraft:block.enchantment_table.use",
+          "small_particle": {
+            "type": "minecraft:ash"
+          },
+          "large_particle": {
+            "type": "minecraft:ash"
+          }
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "descent_items:saddle_slot_clear"
+        }
+      }
+    ]
+  }
+}
