@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:command",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:goat_horn",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:custom_data": {
+                "descent": "mysterious_pearl"
+              },
+              "minecraft:item_name": "Mysterious Pearl",
+              "minecraft:item_model": "descent_items:mysterious_pearl",
+              "minecraft:tooltip_style": "descent_tooltips:descent_tooltip_normal",
+              "minecraft:instrument": "descent_items:curio",
+              "minecraft:use_cooldown": {
+                "seconds": 20,
+                "cooldown_group": "descent:curio"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -16,12 +16,7 @@
               "minecraft:item_name": "Sacrificial Totem",
               "minecraft:item_model": "descent_items:sacrificial_totem",
               "minecraft:tooltip_style": "descent_tooltips:descent_tooltip_normal",
-              "minecraft:instrument": {
-                "sound_event": "minecraft:intentionally_empty",
-                "range": 1,
-                "use_duration": 35,
-                "description": "Curio"
-              },
+              "minecraft:instrument": "descent_items:curio",
               "minecraft:use_cooldown": {
                 "seconds": 35,
                 "cooldown_group": "descent:curio"
