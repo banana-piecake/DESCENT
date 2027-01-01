@@ -25,8 +25,8 @@
               "minecraft:tooltip_style": "descent_tooltips:descent_tooltip_normal",
               "minecraft:lore": [
                 {
-                  "text": "<Supporter Item : Toastietiger999>",
-                  "color": "#bf2b3a",
+                  "text": "<Contributor Item : Toastietiger999>",
+                  "color": "#1c4f30",
                   "italic": false
                 }
               ]
