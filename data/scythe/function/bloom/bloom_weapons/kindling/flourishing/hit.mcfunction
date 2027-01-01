@@ -1,2 +1,3 @@
-execute at @s run damage @s 4 minecraft:on_fire by @p[scores={descent_kindling_active_timer=1..}]
+execute at @s run damage @s 3 minecraft:on_fire by @p[scores={descent_kindling_active_timer=1..}]
+item replace entity @s saddle with echo_shard[equippable={slot:"saddle",equip_sound:"intentionally_empty"},item_model="air",enchantments={"descent_items:burn_marker":1}]
 #execute at @s run summon small_fireball ~ ~2 ~ {Motion:[0.0,-10.0,0.0],Item:{id:"minecraft:diamond",count:1,components:{"minecraft:item_model":"air"}}}

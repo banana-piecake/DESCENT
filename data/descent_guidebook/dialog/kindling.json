@@ -4,7 +4,7 @@
   "body": [
     {
       "type": "minecraft:plain_message",
-      "contents": "The Kindling is a powerful bloom weapon that spews out flames, when flourishing shoot more powerful soul flames that have a longer range."
+      "contents": "The Kindling is a powerful bloom weapon that spews out flames, when flourishing shoot more powerful soul flames that have a longer range and burn victims."
     },
     {
       "type": "minecraft:item",
