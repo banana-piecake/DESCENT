@@ -85,7 +85,7 @@
   "enchantment.scythe.withertouched.desc": "Bleed hits apply wither.",
   "enchantment.descent_items.bash.desc": "Sneak whilst blocking to charge forwards and bash enemies.",
   "enchantment.descent_items.retribution.desc": "Increases damage to illagers.",
-  "enchantment.descent_items.divide.desc": "Increases damage to mobs that can split.",
+  "enchantment.descent_items.divide.desc": "Increases damage to mobs that can split and stops them from dividing.",
   "enchantment.descent_items.commencement.desc": "Increases damage to end mobs.",
   "enchantment.descent_items.banishment.desc": "Increases damage to nether mobs."
 }

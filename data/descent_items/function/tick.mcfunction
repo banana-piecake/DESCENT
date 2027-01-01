@@ -101,3 +101,8 @@ execute as @e run execute if score @s descent_bash_active_timer matches 1.. run 
 execute as @e run execute if score @s descent_bash_holding matches 1.. run scoreboard players remove @s descent_bash_holding 1
 execute as @a[scores={descent_bash_active_timer=1..}] run execute as @s at @s run execute as @e[distance=0.01..1.2] run damage @s 4 minecraft:player_attack by @n
 
+
+#divide ench
+execute as @e[type=#descent_items:splits,nbt={active_effects:[{id:"minecraft:unluck",amplifier:46b}]},nbt={Size:2}] run kill @s
+execute as @e[type=#descent_items:splits,nbt={active_effects:[{id:"minecraft:unluck",amplifier:46b}]},nbt={Size:1}] run kill @s
+execute as @e[type=#descent_items:splits,nbt={active_effects:[{id:"minecraft:unluck",amplifier:46b}]},nbt={Size:0}] run kill @s
