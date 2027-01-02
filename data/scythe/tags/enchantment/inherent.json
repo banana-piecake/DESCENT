@@ -39,6 +39,8 @@
     "descent_items:sequencing",
     "descent_items:pandemonium",
     "scythe:supernova",
-    "descent_items:overheat"
+    "descent_items:overheat",
+    "scythe:haemokinesis",
+    "scythe:telekinesis"
   ]
 }

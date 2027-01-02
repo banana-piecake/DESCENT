@@ -1,0 +1,36 @@
+{
+  "description": {
+    "text": "Telekinesis",
+    "color": "#a9bafe"
+  },
+  "exclusive_set": "#scythe:inherent",
+  "supported_items": "#minecraft:pickaxes",
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "slots": [
+    "mainhand"
+  ],
+  "effects": {
+    "minecraft:hit_block": [
+      {
+        "requirements": {
+          "type": "minecraft:random_chance",
+          "chance": 0.03
+        },
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "descent_items:weapons/telekinesis"
+        }
+      }
+    ]
+  }
+}
