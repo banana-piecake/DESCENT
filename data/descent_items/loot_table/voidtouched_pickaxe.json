@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:command",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_pickaxe",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:item_name": "Voidtouched Pickaxe",
+              "minecraft:item_model": "descent_items:voidtouched_pickaxe",
+              "minecraft:tooltip_style": "descent_tooltips:descent_tooltip_normal",
+              "minecraft:enchantments": {
+                "scythe:telekinesis": 1,
+                "scythe:void_cull": 1
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
